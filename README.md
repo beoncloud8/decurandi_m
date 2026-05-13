@@ -1,16 +1,27 @@
-# React + Vite
+# Decurandi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Decurandi** is a privacy-first, AI-driven medical information system designed to bridge the information gap between patients and medical providers.
 
-Currently, two official plugins are available:
+## 📚 Project Tutorials
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+We have created a comprehensive set of tutorials to help you understand and develop Decurandi:
 
-## React Compiler
+1.  [**Project Overview**](./tutorials/01-overview.md): Vision, features, and tech stack.
+2.  [**Getting Started**](./tutorials/02-getting-started.md): Installation and environment setup.
+3.  [**Privacy Architecture**](./tutorials/03-privacy-architecture.md): How our Edge Scrubbing layer protects patient data.
+4.  [**API Integration**](./tutorials/04-api-integration.md): Deep dive into MedGemma and Gemini API.
+5.  [**UI/UX Design**](./tutorials/05-ui-ux-design.md): Understanding the glassmorphism design system.
+6.  [**Local Gemma Setup**](./tutorials/06-gemma-local-tutorial.md): How to run the local Edge model using Ollama.
+7.  [**Literature Grounding & RAG**](./tutorials/07-vertex-ai-rag-tutorial.md): Preventing hallucination with Vertex AI Search.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Quick Start
+
+1.  `npm install`
+2.  `cp .env.local.example .env.local` (Add your Gemini API Key)
+3.  `npm run dev`
+
+---
+*Built with React, Vite, and Gemini.*
+

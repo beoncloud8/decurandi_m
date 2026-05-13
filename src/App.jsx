@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './App.css';
+import logoImg from './assets/decurandi_logo.png';
 
 // Simple mock for Gemma API (Local Edge Mock)
 const mockGemmaScrub = async (transcript) => {
@@ -89,7 +90,7 @@ function App() {
   const [stage, setStage] = useState('intake'); // intake, processing, results
   const [loadingMsg, setLoadingMsg] = useState("");
   const [results, setResults] = useState(null);
-  const [activeTab, setActiveTab] = useState('provider');
+  const [activeTab, setActiveTab] = useState('clinical');
 
   const toggleRecording = () => {
     if (!isRecording) {
@@ -128,9 +129,10 @@ function App() {
 
   return (
     <div className="app-container">
-      <header>
+      <header style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+        <img src={logoImg} alt="Decurandi Logo" style={{width: '80px', height: '80px', marginBottom: '0.5rem'}} />
         <h1 className="logo">Decurandi</h1>
-        <p className="subtitle">Bridging the Clinical Information Gap</p>
+        <p className="subtitle">Bridging the information gap between patients and medical providers, for better and effective diagnosis and consultation.</p>
       </header>
 
       {stage === 'processing' && (
@@ -181,10 +183,10 @@ function App() {
         <div className="output-view">
           <div className="tabs">
             <button 
-              className={`btn tab-btn ${activeTab === 'provider' ? 'active' : ''}`}
-              onClick={() => setActiveTab('provider')}
+              className={`btn tab-btn ${activeTab === 'clinical' ? 'active' : ''}`}
+              onClick={() => setActiveTab('clinical')}
             >
-              Provider Brief
+              Doctor's Note
             </button>
             <button 
               className={`btn tab-btn ${activeTab === 'patient' ? 'active' : ''}`}
@@ -194,9 +196,9 @@ function App() {
             </button>
           </div>
 
-          {activeTab === 'provider' ? (
+          {activeTab === 'clinical' ? (
             <div className="report-card glass">
-              <h3>Provider Brief</h3>
+              <h3>Doctor's Note</h3>
               <p style={{fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '1.5rem'}}>
                 Securely delivered to EHR. PHI scrubbed at edge.
               </p>
