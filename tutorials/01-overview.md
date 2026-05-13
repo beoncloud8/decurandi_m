@@ -11,6 +11,7 @@ The name **Decurandi** comes from the Latin "de curando," relating to the act of
 - **Multi-Modal Intake**: Support for voice-to-text and manual symptom entry.
 - **Privacy Guard (Edge Scrubbing)**: A specialized "Edge" layer (simulated via Gemma) that scrubs Protected Health Information (PHI) before any data leaves the local device.
 - **MedGemma Clinical Intelligence**: Integration with specialized medical LLMs (via Gemini API) to generate structured clinical summaries.
+- **Configurable Edge Intelligence**: Choose between **Gemma 4 E2B** (fast/efficient) and **Gemma 4 E4B** (high-reasoning) based on device capabilities.
 - **Dual-View Results**:
     - **Doctor's Note**: A professional HPI (History of Present Illness), Red Flags, and Differential Diagnosis (DDx) for the clinician.
     - **Patient Guide**: A simplified, low-literacy summary with actionable questions for the patient to ask during their visit.

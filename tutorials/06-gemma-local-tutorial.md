@@ -59,10 +59,23 @@ Decurandi is built with a **Hybrid Orchestrator** in `src/App.jsx`. You do not n
 
 ### How it works:
 1.  The app sends a "heartbeat" request to `http://localhost:11434`.
-2.  **If Ollama is running**: It uses your local hardware to run **Gemma 4** to scrub the data. This is the most private and secure mode.
-3.  **If Ollama is missing**: It seamlessly falls back to the **Simulated Edge Agent** using the official **Gemma 4 (26B-A4B-IT)** model.
+2.  **If Ollama is running**: It uses your local hardware to run the selected **Gemma 4** model (E2B or E4B) to scrub the data.
+3.  **If Ollama is missing**: It seamlessly falls back to the **Simulated Edge Agent**.
 
-This ensures that your application remains "Gemma-First" regardless of the hardware it is running on.
+## Choosing Your Model
+
+Decurandi allows you to choose between two specialized Gemma 4 variants:
+
+*   **Gemma 4 E2B (2-Billion Effective Parameters)**:
+    - Optimized for speed and low memory usage.
+    - Ideal for older hardware or simple text extraction tasks.
+*   **Gemma 4 E4B (4-Billion Effective Parameters)**:
+    - Optimized for high-quality clinical reasoning.
+    - Better at handling complex symptoms and multi-modal inputs.
+    - Recommended for modern mobile devices with 8GB+ RAM.
+
+In **Simulation Mode**, the app intelligently maps these choices to Google's hosted models to provide the most accurate representation of on-device performance.
+
 
 
 

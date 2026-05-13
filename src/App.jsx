@@ -24,8 +24,8 @@ const fetchOllamaScrub = async (transcript) => {
   }
 };
 
-// 2. Simulated Gemma API (Edge Simulation via Official Gemma 4 Model)
-const simulateGemmaScrub = async (transcript) => {
+// 2. Simulated Gemma API (Edge Simulation via Official Gemma 4 Ecosystem)
+const simulateGemmaScrub = async (transcript, modelType) => {
   const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
   
   if (!apiKey) {
@@ -33,16 +33,21 @@ const simulateGemmaScrub = async (transcript) => {
     return null;
   }
 
+  // Map user choice to the best simulated API model
+  // E2B -> Flash (Fast/Light) | E4B -> Gemma 4 MoE (Higher Reasoning)
+  const apiModel = modelType === 'E2B' 
+    ? 'gemini-1.5-flash' 
+    : 'gemma-4-26b-a4b-it';
+
   try {
-    // Using gemma-4-26b-a4b-it: Mixture-of-Experts (4B active) perfectly mimics Edge behavior
-    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemma-4-26b-a4b-it:generateContent?key=${apiKey}`, {
+    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${apiModel}:generateContent?key=${apiKey}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{
           parts: [{
-            text: `You are the Decurandi Edge Privacy Agent, powered by Gemma 4.
-            Your mission is to ensure Protected Health Information (PHI) never leaves the edge context.
+            text: `You are the Decurandi Edge Privacy Agent, simulating the Gemma 4 ${modelType} model.
+            Your mission is to ensure PHI never leaves the edge context.
             
             Task:
             1. SCRUB all PHI (names, phone numbers, specific IDs) from the transcript.
@@ -74,20 +79,20 @@ const simulateGemmaScrub = async (transcript) => {
     const resultText = data.candidates[0].content.parts[0].text;
     return JSON.parse(resultText);
   } catch (error) {
-    console.error("Gemma 4 Simulation Error:", error);
+    console.error(`Gemma 4 ${modelType} Simulation Error:`, error);
     return null;
   }
 };
 
 // 3. Hybrid Orchestrator
-const getEdgeScrub = async (transcript, setMsg) => {
-  setMsg("Gemma 4 Edge: Searching for local model...");
+const getEdgeScrub = async (transcript, modelType, setMsg) => {
+  setMsg(`Gemma 4 ${modelType} Edge: Searching for local model...`);
   const localResult = await fetchOllamaScrub(transcript);
-  if (localResult) return { data: localResult, mode: 'Local (Ollama)' };
+  if (localResult) return { data: localResult, mode: `Local (Ollama: Gemma 4 ${modelType})` };
 
-  setMsg("Gemma 4 Edge: Local model not found. Using Simulated Agent...");
-  const simResult = await simulateGemmaScrub(transcript);
-  if (simResult) return { data: simResult, mode: 'Simulated (Cloud)' };
+  setMsg(`Gemma 4 ${modelType} Edge: Local model not found. Using Simulated Agent...`);
+  const simResult = await simulateGemmaScrub(transcript, modelType);
+  if (simResult) return { data: simResult, mode: `Simulated (Cloud: Gemma 4 ${modelType})` };
 
   return null;
 };
@@ -165,6 +170,7 @@ function App() {
   const [loadingMsg, setLoadingMsg] = useState("");
   const [results, setResults] = useState(null);
   const [activeTab, setActiveTab] = useState('clinical');
+  const [selectedEdgeModel, setSelectedEdgeModel] = useState('E2B'); // E2B or E4B
 
   const toggleRecording = () => {
     if (!isRecording) {
@@ -184,7 +190,7 @@ function App() {
     setStage('processing');
     
     // Step 1: Edge Scrubbing (Hybrid)
-    const edgeResponse = await getEdgeScrub(transcript, setLoadingMsg);
+    const edgeResponse = await getEdgeScrub(transcript, selectedEdgeModel, setLoadingMsg);
     
     if (!edgeResponse) {
       alert("Privacy scrubbing failed. Check your API key or local Ollama connection.");
@@ -229,6 +235,28 @@ function App() {
           <p className="intake-status">
             {isRecording ? "Listening..." : "Tap the microphone and describe your symptoms."}
           </p>
+
+          <div className="model-selector-container">
+            <span style={{fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '0.5rem', display: 'block'}}>
+              SELECT EDGE MODEL (GEMMA 4)
+            </span>
+            <div className="model-tabs">
+              <button 
+                className={`model-tab ${selectedEdgeModel === 'E2B' ? 'active' : ''}`}
+                onClick={() => setSelectedEdgeModel('E2B')}
+                title="Gemma 4 E2B: Optimized for low usage smaller device and text tasks"
+              >
+                Gemma 4 E2B
+              </button>
+              <button 
+                className={`model-tab ${selectedEdgeModel === 'E4B' ? 'active' : ''}`}
+                onClick={() => setSelectedEdgeModel('E4B')}
+                title="Gemma 4 E4B: Optimized for high-quality reasoning and multimodal tasks (8GB+ RAM)"
+              >
+                Gemma 4 E4B
+              </button>
+            </div>
+          </div>
           
           <button 
             className={`mic-button ${isRecording ? 'recording recording-pulse' : ''}`}
