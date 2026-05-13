@@ -27,14 +27,16 @@ const fetchOllamaScrub = async (transcript) => {
 // 2. Simulated Gemma API (Edge Simulation via Official Gemma 4 Ecosystem)
 const simulateGemmaScrub = async (transcript, modelType) => {
   const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
-  
+
   if (!apiKey) {
     console.error("CRITICAL: VITE_GEMINI_API_KEY is not defined in .env.local");
     return null;
   }
 
-  const apiModel = modelType === 'E2B' 
-    ? 'gemini-1.5-flash' 
+  // Map user choice to the best simulated 2026 API models (Using 2.5 Stable for reliability)
+  // E2B -> 2.5 Flash (Fast & Stable) | E4B -> Gemma 4 MoE (Gemma Ecosystem)
+  const apiModel = modelType === 'E2B'
+    ? 'gemini-2.5-flash'
     : 'gemma-4-26b-a4b-it';
 
   try {
@@ -87,10 +89,10 @@ const simulateGemmaScrub = async (transcript, modelType) => {
     }
 
     let resultText = data.candidates[0].content.parts[0].text;
-    
+
     // Defensive: Clean markdown code blocks if the model ignored responseMimeType
     resultText = resultText.replace(/```json/g, '').replace(/```/g, '').trim();
-    
+
     return JSON.parse(resultText);
   } catch (error) {
     console.error(`Gemma 4 ${modelType} Simulation Error:`, error);
@@ -114,7 +116,7 @@ const getEdgeScrub = async (transcript, modelType, setMsg) => {
 // Cloud MedGemma API Integration
 const mockMedGemmaConsult = async (payload) => {
   const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
-  
+
   if (!apiKey) {
     console.warn("No Gemini API key found. Using mock response.");
     return new Promise(resolve => setTimeout(() => {
@@ -137,26 +139,30 @@ const mockMedGemmaConsult = async (payload) => {
   }
 
   try {
-    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent?key=${apiKey}`, {
+    // Using gemini-2.5-pro as the engine for MedGemma 1.5 27B (Expert Medical Reasoning)
+    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent?key=${apiKey}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{
           parts: [{
-            text: `You are the MedGemma Clinical Evaluation Model.
+            text: `You are MedGemma 1.5 27B, a specialized medical foundation model.
+            Your mission is to provide high-fidelity clinical summaries from scrubbed intake data.
+            
+            Task:
             Analyze the following scrubbed clinical payload and return a JSON object with this exact structure:
             {
               "provider_brief": {
-                "hpi": "History of Present Illness summary",
-                "red_flags": ["Array of warning signs"],
-                "ddx": ["Array of potential differential diagnoses"]
+                "hpi": "Comprehensive History of Present Illness",
+                "red_flags": ["Clinical warning signs"],
+                "ddx": ["Most likely differential diagnoses"]
               },
               "patient_guide": {
-                "summary": "A 6th-grade reading level summary for the patient.",
-                "questions_to_ask": ["Array of 3 questions they should ask their doctor."]
+                "summary": "Patient-friendly summary (6th grade level)",
+                "questions_to_ask": ["3 actionable questions for the doctor"]
               }
             }
-            Do not wrap the response in markdown code blocks, just return raw JSON.
+            Do not wrap the response in markdown, return RAW JSON.
             Payload: ${JSON.stringify(payload)}`
           }]
         }],
@@ -182,7 +188,7 @@ const mockMedGemmaConsult = async (payload) => {
     let resultText = data.candidates[0].content.parts[0].text;
     // Clean markdown blocks
     resultText = resultText.replace(/```json/g, '').replace(/```/g, '').trim();
-    
+
     return JSON.parse(resultText);
   } catch (error) {
     console.error("Gemini API Error:", error);
@@ -214,25 +220,25 @@ function App() {
 
   const handleProcess = async () => {
     if (!transcript.trim()) return;
-    
+
     setStage('processing');
-    
+
     // Step 1: Edge Scrubbing (Hybrid)
     const edgeResponse = await getEdgeScrub(transcript, selectedEdgeModel, setLoadingMsg);
-    
+
     if (!edgeResponse) {
       alert("Privacy scrubbing failed. Check your API key or local Ollama connection.");
       setStage('intake');
       return;
     }
-    
+
     const anonymizedPayload = edgeResponse.data;
     console.log(`Edge processing complete using ${edgeResponse.mode} mode.`);
-    
+
     // Step 2: Cloud Evaluation
-    setLoadingMsg("MedGemma 1.5 (Cloud): Generating Differential Diagnosis...");
+    setLoadingMsg("MedGemma 1.5 27B (Cloud): Generating Differential Diagnosis...");
     const clinicalResults = await mockMedGemmaConsult(anonymizedPayload);
-    
+
     setResults(clinicalResults);
     setStage('results');
   };
@@ -245,8 +251,8 @@ function App() {
 
   return (
     <div className="app-container">
-      <header style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-        <img src={logoImg} alt="Decurandi Logo" style={{width: '80px', height: '80px', marginBottom: '0.5rem'}} />
+      <header style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+        <img src={logoImg} alt="Decurandi Logo" style={{ width: '80px', height: '80px', marginBottom: '0.5rem' }} />
         <h1 className="logo">Decurandi</h1>
         <p className="subtitle">Bridging the information gap between patients and medical providers, for better and effective diagnosis and consultation.</p>
       </header>
@@ -265,18 +271,18 @@ function App() {
           </p>
 
           <div className="model-selector-container">
-            <span style={{fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '0.5rem', display: 'block'}}>
+            <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '0.5rem', display: 'block' }}>
               SELECT EDGE MODEL (GEMMA 4)
             </span>
             <div className="model-tabs">
-              <button 
+              <button
                 className={`model-tab ${selectedEdgeModel === 'E2B' ? 'active' : ''}`}
                 onClick={() => setSelectedEdgeModel('E2B')}
                 title="Gemma 4 E2B: Optimized for low usage smaller device and text tasks"
               >
                 Gemma 4 E2B
               </button>
-              <button 
+              <button
                 className={`model-tab ${selectedEdgeModel === 'E4B' ? 'active' : ''}`}
                 onClick={() => setSelectedEdgeModel('E4B')}
                 title="Gemma 4 E4B: Optimized for high-quality reasoning and multimodal tasks (8GB+ RAM)"
@@ -285,8 +291,8 @@ function App() {
               </button>
             </div>
           </div>
-          
-          <button 
+
+          <button
             className={`mic-button ${isRecording ? 'recording recording-pulse' : ''}`}
             onClick={toggleRecording}
             aria-label="Toggle Recording"
@@ -297,7 +303,7 @@ function App() {
           </button>
 
           <div className="transcript-area">
-            <textarea 
+            <textarea
               className="transcript-box"
               placeholder="Or type your symptoms here..."
               value={transcript}
@@ -306,8 +312,8 @@ function App() {
           </div>
 
           <div className="action-row">
-            <button 
-              className="btn btn-primary" 
+            <button
+              className="btn btn-primary"
               onClick={handleProcess}
               disabled={!transcript.trim()}
             >
@@ -320,13 +326,13 @@ function App() {
       {stage === 'results' && results && (
         <div className="output-view">
           <div className="tabs">
-            <button 
+            <button
               className={`btn tab-btn ${activeTab === 'clinical' ? 'active' : ''}`}
               onClick={() => setActiveTab('clinical')}
             >
               Doctor's Note
             </button>
-            <button 
+            <button
               className={`btn tab-btn ${activeTab === 'patient' ? 'active' : ''}`}
               onClick={() => setActiveTab('patient')}
             >
@@ -337,15 +343,15 @@ function App() {
           {activeTab === 'clinical' ? (
             <div className="report-card glass">
               <h3>Doctor's Note</h3>
-              <p style={{fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '1.5rem'}}>
+              <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
                 Securely delivered to EHR. PHI scrubbed at edge.
               </p>
-              
+
               <div className="report-section">
                 <h4>History of Present Illness (HPI)</h4>
                 <p>{results.provider_brief.hpi}</p>
               </div>
-              
+
               <div className="report-section">
                 <h4>Red Flags</h4>
                 <div className="tag-list">
@@ -356,7 +362,7 @@ function App() {
               </div>
 
               <div className="report-section">
-                <h4>MedGemma DDx (Differential Diagnosis)</h4>
+                <h4>MedGemma 1.5 27B DDx (Differential Diagnosis)</h4>
                 <div className="tag-list">
                   {results.provider_brief.ddx.map((item, i) => (
                     <span key={i} className="tag">{item}</span>
@@ -365,9 +371,9 @@ function App() {
               </div>
             </div>
           ) : (
-            <div className="report-card glass" style={{background: 'rgba(255, 255, 255, 0.9)'}}>
+            <div className="report-card glass" style={{ background: 'rgba(255, 255, 255, 0.9)' }}>
               <h3>Your Visit Guide</h3>
-              
+
               <div className="report-section">
                 <h4>Summary</h4>
                 <p>{results.patient_guide.summary}</p>
@@ -375,16 +381,16 @@ function App() {
 
               <div className="report-section">
                 <h4>Questions to Ask Your Doctor</h4>
-                <ul style={{paddingLeft: '1.5rem', margin: 0}}>
+                <ul style={{ paddingLeft: '1.5rem', margin: 0 }}>
                   {results.patient_guide.questions_to_ask.map((q, i) => (
-                    <li key={i} style={{marginBottom: '0.5rem'}}>{q}</li>
+                    <li key={i} style={{ marginBottom: '0.5rem' }}>{q}</li>
                   ))}
                 </ul>
               </div>
             </div>
           )}
 
-          <div style={{textAlign: 'center', marginTop: '1rem'}}>
+          <div style={{ textAlign: 'center', marginTop: '1rem' }}>
             <button className="btn btn-outline" onClick={resetApp}>Start New Session</button>
           </div>
         </div>

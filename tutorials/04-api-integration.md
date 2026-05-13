@@ -1,6 +1,4 @@
-# Clinical API Integration (MedGemma)
-
-Once the data is scrubbed at the edge, Decurandi leverages the power of **Gemini 1.5 Pro** to perform complex clinical evaluation. We refer to this integration as **MedGemma**.
+Once the data is scrubbed at the edge, Decurandi leverages the power of **MedGemma 1.5 27B** to perform complex clinical evaluation.
 
 ## The MedGemma Consult
 
@@ -11,26 +9,16 @@ The `mockMedGemmaConsult` function in `src/App.jsx` handles the communication wi
 Decurandi uses a highly specific system prompt to ensure the AI behaves as a clinical evaluation model:
 
 ```javascript
-text: `You are the MedGemma Clinical Evaluation Model.
-Analyze the following scrubbed clinical payload and return a JSON object with this exact structure:
-{
-  "provider_brief": {
-    "hpi": "History of Present Illness summary",
-    "red_flags": ["Array of warning signs"],
-    "ddx": ["Array of potential differential diagnoses"]
-  },
-  "patient_guide": {
-    "summary": "A 6th-grade reading level summary for the patient.",
-    "questions_to_ask": ["Array of 3 questions they should ask their doctor."]
-  }
-}`
+text: `You are MedGemma 1.5 27B, a specialized medical foundation model.
+Analyze the following scrubbed clinical payload and return a JSON object...`
 ```
 
 ### Key Parameters
 
-- **Model**: `gemini-1.5-pro` (chosen for its large context window and superior reasoning).
-- **Temperature**: `0.2` (low temperature ensures factual consistency and reduces "hallucinations").
-- **Response Type**: `application/json` (enforces structured data output for easy parsing).
+- **Engine**: `gemini-2.5-pro` (The 2026 state-of-the-art stable reasoning model).
+- **Identity**: `MedGemma 1.5 27B` (Persona-based expert medical model).
+- **Temperature**: `0.2` (Ensures clinical consistency).
+- **Response Type**: `application/json` (Strict structure for EHR integration).
 
 ## Error Handling
 

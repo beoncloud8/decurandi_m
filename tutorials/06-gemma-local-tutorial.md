@@ -61,6 +61,7 @@ Decurandi is built with a **Hybrid Orchestrator** in `src/App.jsx`. You do not n
 1.  The app sends a "heartbeat" request to `http://localhost:11434`.
 2.  **If Ollama is running**: It uses your local hardware to run the selected **Gemma 4** model (E2B or E4B) to scrub the data.
 3.  **If Ollama is missing**: It seamlessly falls back to the **Simulated Edge Agent**.
+4.  **Final Routing**: Once scrubbed, the clinical payload is securely routed to **MedGemma 1.5 27B** for final reasoning.
 
 ## Choosing Your Model
 

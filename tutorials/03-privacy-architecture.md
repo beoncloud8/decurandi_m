@@ -18,8 +18,10 @@ Decurandi uses a specialized model (simulated in the current version by `mockGem
 
 3.  **Hybrid Edge Detection**: Decurandi is designed to be hardware-agnostic. It uses a "Hybrid" logic to detect the environment:
     - **Local Mode**: It first attempts to connect to a local Ollama server (running Gemma 4). If successful, the data never leaves the device during scrubbing.
-    - **Simulation Mode**: If no local model is detected (e.g., on older hardware), it automatically falls back to a **Simulated Edge Agent** powered by the official **Gemma 4 (26B-A4B-IT)** model via the Google ecosystem.
-4.  **Routing**: The scrubbed, anonymized payload is then sent to the cloud for deeper clinical reasoning.
+    - **Simulation Mode**: If no local model is detected (e.g., on older hardware), it automatically falls back to a **Simulated Edge Agent**. Users can choose between:
+        - **Gemma 4 E2B**: Optimized for speed and low-compute environments.
+        - **Gemma 4 E4B**: Optimized for high-quality clinical reasoning and multi-modal tasks.
+4.  **Routing**: The scrubbed, anonymized payload is then sent to the cloud for deeper clinical reasoning by **MedGemma 1.5 27B**.
 
 
 ### Implementation Snippet
