@@ -17,9 +17,10 @@ Sending this raw data to a cloud LLM can violate privacy standards (like HIPAA i
 Decurandi uses a specialized model (simulated in the current version by `mockGemmaScrub`) intended to run on the user's "edge" device (browser or mobile app).
 
 3.  **Hybrid Edge Detection**: Decurandi is designed to be hardware-agnostic. It uses a "Hybrid" logic to detect the environment:
-    - **Local Mode**: It first attempts to connect to a local Ollama server (running Gemma). If successful, the data never leaves the device during scrubbing.
-    - **Simulation Mode**: If no local model is detected (e.g., on older hardware), it automatically falls back to a **Simulated Edge Agent** via Gemini 1.5 Flash.
+    - **Local Mode**: It first attempts to connect to a local Ollama server (running Gemma 4). If successful, the data never leaves the device during scrubbing.
+    - **Simulation Mode**: If no local model is detected (e.g., on older hardware), it automatically falls back to a **Simulated Edge Agent** powered by the official **Gemma 4 (26B-A4B-IT)** model via the Google ecosystem.
 4.  **Routing**: The scrubbed, anonymized payload is then sent to the cloud for deeper clinical reasoning.
+
 
 ### Implementation Snippet
 

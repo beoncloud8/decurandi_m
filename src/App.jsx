@@ -24,33 +24,38 @@ const fetchOllamaScrub = async (transcript) => {
   }
 };
 
-// 2. Simulated Gemma API (Edge Simulation via Gemini 1.5 Flash)
+// 2. Simulated Gemma API (Edge Simulation via Official Gemma 4 Model)
 const simulateGemmaScrub = async (transcript) => {
   const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
   
   if (!apiKey) {
-    console.warn("No Gemini API key found for Edge Simulation.");
+    console.warn("No Gemini API key found for Gemma 4 Simulation.");
     return null;
   }
 
   try {
-    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`, {
+    // Using gemma-4-26b-a4b-it: Mixture-of-Experts (4B active) perfectly mimics Edge behavior
+    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemma-4-26b-a4b-it:generateContent?key=${apiKey}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{
           parts: [{
-            text: `You are the Decurandi Edge Privacy Agent (simulating a local Gemma model).
-            SCRUB all PHI (names, phones) and extract facts.
+            text: `You are the Decurandi Edge Privacy Agent, powered by Gemma 4.
+            Your mission is to ensure Protected Health Information (PHI) never leaves the edge context.
+            
+            Task:
+            1. SCRUB all PHI (names, phone numbers, specific IDs) from the transcript.
+            2. Extract clinical facts into structured JSON.
             
             Return ONLY raw JSON:
             {
-              "session_id": "gen-unique-id",
+              "session_id": "unique-id",
               "clinical_payload": {
-                "chief_complaint": "...",
-                "onset": "...",
-                "symptoms": [],
-                "vitals": "..."
+                "chief_complaint": "Summary",
+                "onset": "Duration",
+                "symptoms": ["list"],
+                "vitals": "details"
               },
               "required_routing": "medGemma_1.5_differential_query"
             }
@@ -69,7 +74,7 @@ const simulateGemmaScrub = async (transcript) => {
     const resultText = data.candidates[0].content.parts[0].text;
     return JSON.parse(resultText);
   } catch (error) {
-    console.error("Edge Simulation Error:", error);
+    console.error("Gemma 4 Simulation Error:", error);
     return null;
   }
 };

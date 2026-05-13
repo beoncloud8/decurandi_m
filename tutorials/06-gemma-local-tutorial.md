@@ -59,9 +59,10 @@ Decurandi is built with a **Hybrid Orchestrator** in `src/App.jsx`. You do not n
 
 ### How it works:
 1.  The app sends a "heartbeat" request to `http://localhost:11434`.
-2.  **If Ollama is running**: It uses your local hardware to scrub the data. This is the most private and secure mode.
-3.  **If Ollama is missing**: It seamlessly falls back to the **Simulated Edge Agent** using Gemini 1.5 Flash. 
+2.  **If Ollama is running**: It uses your local hardware to run **Gemma 4** to scrub the data. This is the most private and secure mode.
+3.  **If Ollama is missing**: It seamlessly falls back to the **Simulated Edge Agent** using the official **Gemma 4 (26B-A4B-IT)** model.
 
-This ensures that your application works perfectly on high-end developer machines and older laptops alike, without any code changes required.
+This ensures that your application remains "Gemma-First" regardless of the hardware it is running on.
+
 
 
