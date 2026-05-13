@@ -16,24 +16,21 @@ Sending this raw data to a cloud LLM can violate privacy standards (like HIPAA i
 
 Decurandi uses a specialized model (simulated in the current version by `mockGemmaScrub`) intended to run on the user's "edge" device (browser or mobile app).
 
-### How it works:
-
-1.  **Local Capture**: The raw transcript is captured locally.
-2.  **Edge Analysis**: The local model (Gemma) analyzes the text to:
-    - Identify and remove PHI.
-    - Extract structured clinical data (symptoms, onset, vitals).
-3.  **Simulation for Hardware Compatibility**: On devices that cannot run local models (e.g., older Macbooks), Decurandi uses a **Simulated Edge Agent** via Gemini 1.5 Flash. This mimics the behavior of a local model while ensuring the project remains functional during development.
+3.  **Hybrid Edge Detection**: Decurandi is designed to be hardware-agnostic. It uses a "Hybrid" logic to detect the environment:
+    - **Local Mode**: It first attempts to connect to a local Ollama server (running Gemma). If successful, the data never leaves the device during scrubbing.
+    - **Simulation Mode**: If no local model is detected (e.g., on older hardware), it automatically falls back to a **Simulated Edge Agent** via Gemini 1.5 Flash.
 4.  **Routing**: The scrubbed, anonymized payload is then sent to the cloud for deeper clinical reasoning.
 
 ### Implementation Snippet
 
-In `src/App.jsx`, the scrubbing process uses the `simulateGemmaScrub` function:
+In `src/App.jsx`, the scrubbing process is managed by the `getEdgeScrub` orchestrator:
 
 ```javascript
-// Step 1: Local Scrubbing (Simulated for Demo)
-setLoadingMsg("Gemma 4 Edge (Simulated): Scrubbing PHI & extracting clinical data...");
-const anonymizedPayload = await simulateGemmaScrub(transcript);
+// Step 1: Edge Scrubbing (Hybrid Orchestrator)
+const edgeResponse = await getEdgeScrub(transcript, setLoadingMsg);
+// This automatically chooses between Local Ollama and Simulated Gemini.
 ```
+
 
 
 By the time the data reaches the cloud API, it is purely clinical and contains no identifiable patient information.

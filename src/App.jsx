@@ -2,24 +2,35 @@ import React, { useState } from 'react';
 import './App.css';
 import logoImg from './assets/decurandi_logo.png';
 
-// Simulated Gemma API (Edge Simulation via Gemini 1.5 Flash)
+// 1. Local Ollama Integration (True Edge)
+const fetchOllamaScrub = async (transcript) => {
+  try {
+    const response = await fetch('http://localhost:11434/api/generate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'gemma2:2b',
+        prompt: `SCRUB PHI and extract clinical JSON from this transcript: ${transcript}`,
+        system: "Return ONLY JSON with keys: session_id, clinical_payload (chief_complaint, onset, symptoms, vitals), required_routing.",
+        stream: false,
+        format: "json"
+      })
+    });
+    const data = await response.json();
+    return JSON.parse(data.response);
+  } catch (e) {
+    console.log("Local Ollama not found, falling back to simulation.");
+    return null;
+  }
+};
+
+// 2. Simulated Gemma API (Edge Simulation via Gemini 1.5 Flash)
 const simulateGemmaScrub = async (transcript) => {
   const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
   
   if (!apiKey) {
-    console.warn("No Gemini API key found for Edge Simulation. Using static mock.");
-    return new Promise(resolve => setTimeout(() => {
-      resolve({
-        session_id: "demo-session-123",
-        clinical_payload: {
-          chief_complaint: "Patient reports feeling unwell (Static Mock).",
-          onset: "Not specified",
-          symptoms: transcript.split(' ').filter(w => w.length > 5),
-          vitals: "Unknown"
-        },
-        required_routing: "medGemma_1.5_differential_query"
-      });
-    }, 1000));
+    console.warn("No Gemini API key found for Edge Simulation.");
+    return null;
   }
 
   try {
@@ -30,17 +41,16 @@ const simulateGemmaScrub = async (transcript) => {
         contents: [{
           parts: [{
             text: `You are the Decurandi Edge Privacy Agent (simulating a local Gemma model).
-            Your task is to SCRUB all Protected Health Information (PHI) like names, phone numbers, and addresses from the transcript.
-            Then, extract the clinical facts into a JSON object.
+            SCRUB all PHI (names, phones) and extract facts.
             
-            Return ONLY raw JSON with this exact structure:
+            Return ONLY raw JSON:
             {
               "session_id": "gen-unique-id",
               "clinical_payload": {
-                "chief_complaint": "Summary of symptoms",
-                "onset": "How long they have had it",
-                "symptoms": ["list", "of", "symptoms"],
-                "vitals": "Any vitals mentioned"
+                "chief_complaint": "...",
+                "onset": "...",
+                "symptoms": [],
+                "vitals": "..."
               },
               "required_routing": "medGemma_1.5_differential_query"
             }
@@ -62,6 +72,19 @@ const simulateGemmaScrub = async (transcript) => {
     console.error("Edge Simulation Error:", error);
     return null;
   }
+};
+
+// 3. Hybrid Orchestrator
+const getEdgeScrub = async (transcript, setMsg) => {
+  setMsg("Gemma 4 Edge: Searching for local model...");
+  const localResult = await fetchOllamaScrub(transcript);
+  if (localResult) return { data: localResult, mode: 'Local (Ollama)' };
+
+  setMsg("Gemma 4 Edge: Local model not found. Using Simulated Agent...");
+  const simResult = await simulateGemmaScrub(transcript);
+  if (simResult) return { data: simResult, mode: 'Simulated (Cloud)' };
+
+  return null;
 };
 
 // Cloud MedGemma API Integration
@@ -155,15 +178,17 @@ function App() {
     
     setStage('processing');
     
-    // Step 1: Local Scrubbing (Privacy Guard)
-    setLoadingMsg("Gemma 4 Edge (Simulated): Scrubbing PHI & extracting clinical data...");
-    const anonymizedPayload = await simulateGemmaScrub(transcript);
+    // Step 1: Edge Scrubbing (Hybrid)
+    const edgeResponse = await getEdgeScrub(transcript, setLoadingMsg);
     
-    if (!anonymizedPayload) {
-      alert("Privacy scrubbing failed. Please try again.");
+    if (!edgeResponse) {
+      alert("Privacy scrubbing failed. Check your API key or local Ollama connection.");
       setStage('intake');
       return;
     }
+    
+    const anonymizedPayload = edgeResponse.data;
+    console.log(`Edge processing complete using ${edgeResponse.mode} mode.`);
     
     // Step 2: Cloud Evaluation
     setLoadingMsg("MedGemma 1.5 (Cloud): Generating Differential Diagnosis...");
