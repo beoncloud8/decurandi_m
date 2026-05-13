@@ -29,12 +29,10 @@ const simulateGemmaScrub = async (transcript, modelType) => {
   const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
   
   if (!apiKey) {
-    console.warn("No Gemini API key found for Gemma 4 Simulation.");
+    console.error("CRITICAL: VITE_GEMINI_API_KEY is not defined in .env.local");
     return null;
   }
 
-  // Map user choice to the best simulated API model
-  // E2B -> Flash (Fast/Light) | E4B -> Gemma 4 MoE (Higher Reasoning)
   const apiModel = modelType === 'E2B' 
     ? 'gemini-1.5-flash' 
     : 'gemma-4-26b-a4b-it';
@@ -53,7 +51,8 @@ const simulateGemmaScrub = async (transcript, modelType) => {
             1. SCRUB all PHI (names, phone numbers, specific IDs) from the transcript.
             2. Extract clinical facts into structured JSON.
             
-            Return ONLY raw JSON:
+            Return ONLY raw JSON. Do not use markdown blocks.
+            Structure:
             {
               "session_id": "unique-id",
               "clinical_payload": {
@@ -75,8 +74,23 @@ const simulateGemmaScrub = async (transcript, modelType) => {
       })
     });
 
+    if (!response.ok) {
+      const errData = await response.json();
+      console.error("API Response Error:", errData);
+      return null;
+    }
+
     const data = await response.json();
-    const resultText = data.candidates[0].content.parts[0].text;
+    if (!data.candidates?.[0]?.content?.parts?.[0]?.text) {
+      console.error("Malformed API response:", data);
+      return null;
+    }
+
+    let resultText = data.candidates[0].content.parts[0].text;
+    
+    // Defensive: Clean markdown code blocks if the model ignored responseMimeType
+    resultText = resultText.replace(/```json/g, '').replace(/```/g, '').trim();
+    
     return JSON.parse(resultText);
   } catch (error) {
     console.error(`Gemma 4 ${modelType} Simulation Error:`, error);
@@ -153,8 +167,22 @@ const mockMedGemmaConsult = async (payload) => {
       })
     });
 
+    if (!response.ok) {
+      const errData = await response.json();
+      console.error("Gemini API HTTP Error:", errData);
+      return null;
+    }
+
     const data = await response.json();
-    const resultText = data.candidates[0].content.parts[0].text;
+    if (!data.candidates?.[0]?.content?.parts?.[0]?.text) {
+      console.error("Malformed Clinical API response:", data);
+      return null;
+    }
+
+    let resultText = data.candidates[0].content.parts[0].text;
+    // Clean markdown blocks
+    resultText = resultText.replace(/```json/g, '').replace(/```/g, '').trim();
+    
     return JSON.parse(resultText);
   } catch (error) {
     console.error("Gemini API Error:", error);
