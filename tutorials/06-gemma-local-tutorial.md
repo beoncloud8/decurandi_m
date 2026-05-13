@@ -52,3 +52,12 @@ async function askLocalGemma(prompt) {
 > [!TIP]
 > **CORS Issues:** Since your web app will run on `localhost:5173` (Vite) and Ollama on `localhost:11434`, you may encounter CORS errors. To fix this, you need to set an environment variable before starting Ollama:
 > `OLLAMA_ORIGINS="http://localhost:5173" ollama serve`
+
+## Alternative: Simulated Edge Agent
+
+If your hardware cannot run local models (e.g., older MacBooks), Decurandi includes a **Simulation Mode**.
+
+Instead of calling a local Ollama server, the app uses **Gemini 1.5 Flash** to simulate the behavior of the Edge Agent. This allows you to develop the UI flow and multi-agent logic without needing powerful local hardware.
+
+To use Simulation Mode, ensure your `VITE_GEMINI_API_KEY` is set in `.env.local`. The app will automatically fall back to simulation if it cannot detect a local model or if configured to do so in `src/App.jsx`.
+

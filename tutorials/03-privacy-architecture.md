@@ -22,17 +22,19 @@ Decurandi uses a specialized model (simulated in the current version by `mockGem
 2.  **Edge Analysis**: The local model (Gemma) analyzes the text to:
     - Identify and remove PHI.
     - Extract structured clinical data (symptoms, onset, vitals).
-3.  **Routing**: The scrubbed, anonymized payload is then sent to the cloud for deeper clinical reasoning.
+3.  **Simulation for Hardware Compatibility**: On devices that cannot run local models (e.g., older Macbooks), Decurandi uses a **Simulated Edge Agent** via Gemini 1.5 Flash. This mimics the behavior of a local model while ensuring the project remains functional during development.
+4.  **Routing**: The scrubbed, anonymized payload is then sent to the cloud for deeper clinical reasoning.
 
 ### Implementation Snippet
 
-In `src/App.jsx`, the scrubbing process is the first step of the `handleProcess` function:
+In `src/App.jsx`, the scrubbing process uses the `simulateGemmaScrub` function:
 
 ```javascript
-// Step 1: Local Scrubbing (Privacy Guard)
-setLoadingMsg("Gemma 4 Edge: Scrubbing PHI & extracting clinical data...");
-const anonymizedPayload = await mockGemmaScrub(transcript);
+// Step 1: Local Scrubbing (Simulated for Demo)
+setLoadingMsg("Gemma 4 Edge (Simulated): Scrubbing PHI & extracting clinical data...");
+const anonymizedPayload = await simulateGemmaScrub(transcript);
 ```
+
 
 By the time the data reaches the cloud API, it is purely clinical and contains no identifiable patient information.
 

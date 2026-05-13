@@ -2,20 +2,66 @@ import React, { useState } from 'react';
 import './App.css';
 import logoImg from './assets/decurandi_logo.png';
 
-// Simple mock for Gemma API (Local Edge Mock)
-const mockGemmaScrub = async (transcript) => {
-  return new Promise(resolve => setTimeout(() => {
-    resolve({
-      session_id: "demo-session-123",
-      clinical_payload: {
-        chief_complaint: "Patient reports feeling unwell based on transcript.",
-        onset: "Not specified",
-        symptoms: transcript.split(' ').filter(w => w.length > 5), // naive mock
-        vitals: "Unknown"
-      },
-      required_routing: "medGemma_1.5_differential_query"
+// Simulated Gemma API (Edge Simulation via Gemini 1.5 Flash)
+const simulateGemmaScrub = async (transcript) => {
+  const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
+  
+  if (!apiKey) {
+    console.warn("No Gemini API key found for Edge Simulation. Using static mock.");
+    return new Promise(resolve => setTimeout(() => {
+      resolve({
+        session_id: "demo-session-123",
+        clinical_payload: {
+          chief_complaint: "Patient reports feeling unwell (Static Mock).",
+          onset: "Not specified",
+          symptoms: transcript.split(' ').filter(w => w.length > 5),
+          vitals: "Unknown"
+        },
+        required_routing: "medGemma_1.5_differential_query"
+      });
+    }, 1000));
+  }
+
+  try {
+    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{
+          parts: [{
+            text: `You are the Decurandi Edge Privacy Agent (simulating a local Gemma model).
+            Your task is to SCRUB all Protected Health Information (PHI) like names, phone numbers, and addresses from the transcript.
+            Then, extract the clinical facts into a JSON object.
+            
+            Return ONLY raw JSON with this exact structure:
+            {
+              "session_id": "gen-unique-id",
+              "clinical_payload": {
+                "chief_complaint": "Summary of symptoms",
+                "onset": "How long they have had it",
+                "symptoms": ["list", "of", "symptoms"],
+                "vitals": "Any vitals mentioned"
+              },
+              "required_routing": "medGemma_1.5_differential_query"
+            }
+            
+            Transcript: ${transcript}`
+          }]
+        }],
+        generationConfig: {
+          temperature: 0.1,
+          responseMimeType: "application/json"
+        }
+      })
     });
-  }, 1500));
+
+    const data = await response.json();
+    const resultText = data.candidates[0].content.parts[0].text;
+    return JSON.parse(resultText);
+  } catch (error) {
+    console.error("Edge Simulation Error:", error);
+    return null;
+  }
 };
 
 // Cloud MedGemma API Integration
@@ -110,8 +156,14 @@ function App() {
     setStage('processing');
     
     // Step 1: Local Scrubbing (Privacy Guard)
-    setLoadingMsg("Gemma 4 Edge: Scrubbing PHI & extracting clinical data...");
-    const anonymizedPayload = await mockGemmaScrub(transcript);
+    setLoadingMsg("Gemma 4 Edge (Simulated): Scrubbing PHI & extracting clinical data...");
+    const anonymizedPayload = await simulateGemmaScrub(transcript);
+    
+    if (!anonymizedPayload) {
+      alert("Privacy scrubbing failed. Please try again.");
+      setStage('intake');
+      return;
+    }
     
     // Step 2: Cloud Evaluation
     setLoadingMsg("MedGemma 1.5 (Cloud): Generating Differential Diagnosis...");
