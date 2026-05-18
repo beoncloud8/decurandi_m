@@ -1,0 +1,2042 @@
+[
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Autosomal dominant deafness-onychodystrophy syndrome (DOOR syndrome)",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/1685/doors-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/autosomal_dominant_deafness_onychodystrophy_syndrome_door_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:07Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Autosomal dominant deafness-onychodystrophy syndrome (DOOR syndrome)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4267685/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/autosomal_dominant_deafness_onychodystrophy_syndrome_door_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:12Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Congenital Deafness on Auditory Nerve Synapses",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202439/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/congenital_deafness_on_auditory_nerve_synapses_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:15Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Conductive deafness with malformed external ear",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/ear,-nose,-and-throat-disorders/hearing-loss/hearing-loss",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/conductive_deafness_with_malformed_external_ear_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:21Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Conductive deafness with malformed external ear",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1048839/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/conductive_deafness_with_malformed_external_ear_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:24Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Congenital deafness with vitiligo and achalasia (Rozycki syndrome)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5100941/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/congenital_deafness_with_vitiligo_and_achalasia_rozycki_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:28Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Corneal dystrophy and perceptive deafness (Harboyan syndrome)",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/1529/corneal-dystrophy-perceptive-deafness-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/corneal_dystrophy_and_perceptive_deafness_harboyan_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:31Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Congenital ectodermal dysplasia",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4195577/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/congenital_ectodermal_dysplasia_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:33Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness and myopia syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/12844/high-myopia-sensorineural-deafness-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_and_myopia_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:37Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness and myopia syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1051192/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_and_myopia_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:40Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness and myopia syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1734461/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_and_myopia_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:01Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Congenital deafness with labyrinthine aplasia, microtia, and microdontia",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/10707/deafness-with-labyrinthine-aplasia-microtia-and-microdontia",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/congenital_deafness_with_labyrinthine_aplasia_microtia_and_microdontia_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:08Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness with labyrinthine aplasia microtia and microdontia (LAMM syndrome)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7853916/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_with_labyrinthine_aplasia_microtia_and_microdontia_lamm_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:09Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness with labyrinthine aplasia microtia and microdontia (LAMM syndrome)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3042908/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_with_labyrinthine_aplasia_microtia_and_microdontia_lamm_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:12Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, X-linked 2 (DFNX2)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7342752/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_x_linked_2_dfnx2_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:14Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, X-linked 2 (DFNX2)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8193640/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_x_linked_2_dfnx2_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:18Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 17 (DFNA17)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1377736/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_17_dfna17_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:21Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 17 (DFNA17)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12941242/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_17_dfna17_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:24Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 17 (DFNA17)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4261959/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_17_dfna17_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:28Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 22 (DFNA22)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1235492/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_22_dfna22_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:31Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 22 (DFNA22)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10296186/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_22_dfna22_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:35Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 23 (DFNA23)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1378045/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_23_dfna23_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:38Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 23 (DFNA23)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361970/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_23_dfna23_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:41Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, autosomal dominant nonsyndromic sensorineural 23 (DFNA23)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1564145/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_autosomal_dominant_nonsyndromic_sensorineural_23_dfna23_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:45Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, dystonia, and cerebral hypomyelination",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/17592/severe-motor-and-intellectual-disabilities-sensorineural-deafness-dystonia-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_dystonia_and_cerebral_hypomyelination_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:49Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, dystonia, and cerebral hypomyelination",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11794251/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_dystonia_and_cerebral_hypomyelination_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:52Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, dystonia, and cerebral hypomyelination",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7057082/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_dystonia_and_cerebral_hypomyelination_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:14:54Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Epiphyseal dysplasia hearing loss dysmorphism",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/2178/epiphyseal-dysplasia-hearing-loss-dysmorphism-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/epiphyseal_dysplasia_hearing_loss_dysmorphism_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:17Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness, epiphyseal dysplasia, short stature",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008277/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_epiphyseal_dysplasia_short_stature_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:02Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness-oligodontia syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/1698/deafness-oligodontia-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_oligodontia_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:06Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness infertility syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/11911/deafness-infertility-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_infertility_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:57Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness-infertility syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5397338/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_infertility_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:13Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness-infertility syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12625433/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_infertility_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:16Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Epiphyseal dysplasia hearing loss dysmorphism",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/2178/epiphyseal-dysplasia-hearing-loss-dysmorphism-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/epiphyseal_dysplasia_hearing_loss_dysmorphism_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:17Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Aids",
+    "source": "Medline Plus",
+    "url": "https://medlineplus.gov/hearingaids.html",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_aids_medline_plus.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:23Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Aids",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4224118/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_aids_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:27Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Aids",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12930665/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_aids_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:30Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Disorders and Deafness",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4105360/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_disorders_and_deafness_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:33Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Disorders and Deafness",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4523052/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_disorders_and_deafness_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:37Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Disorders and Deafness",
+    "source": "Medline Plus Genetics",
+    "url": "https://medlineplus.gov/hearingdisordersanddeafness.html",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_disorders_and_deafness_medline_plus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:40Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Loss",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/hearing-loss/sudden-hearing-loss?query=Hearing%20Disorders%20and%20Deafness",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_loss_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:46Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Loss",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6721611/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_loss_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:49Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Loss",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7274562/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_loss_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:52Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Problems in Children",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/pediatrics/health-supervision-of-the-well-child/screening-tests-for-infants-children-and-adolescents?query=Hearing%20Problems%20in%20Children#Hearing-Tests_v80797455",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_problems_in_children_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:15:59Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Problems in Children",
+    "source": "Medline Plus",
+    "url": "https://medlineplus.gov/hearingproblemsinchildren.html",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_problems_in_children_medline_plus.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:03Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Problems in Children",
+    "source": "Medline Plus",
+    "url": "https://medlineplus.gov/lab-tests/hearing-tests-for-children/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_problems_in_children_medline_plus.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:05Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Problems in Children",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4111446/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_problems_in_children_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:08Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hearing Problems in Children",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9450749/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hearing_problems_in_children_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:10Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Autosomal recessive keratitis-ichthyosis-deafness syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/2946/autosomal-recessive-keratitis-ichthyosis-deafness-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/autosomal_recessive_keratitis_ichthyosis_deafness_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:15Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Autosomal recessive keratitis-ichthyosis-deafness syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10842576/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/autosomal_recessive_keratitis_ichthyosis_deafness_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:18Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Autosomal recessive keratitis-ichthyosis-deafness syndrome",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/cornification-disorders/ichthyosis?query=Ichthyosiform%20erythroderma,%20corneal%20involvement,%20deafness#Treatment_v960868",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/autosomal_recessive_keratitis_ichthyosis_deafness_syndrome_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:23Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Palmoplantar keratoderma with deafness",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/3094/palmoplantar-keratoderma-deafness-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/palmoplantar_keratoderma_with_deafness_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:54Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Palmoplantar keratoderma-deafness syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5726709/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/palmoplantar_keratoderma_deafness_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:30Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Macrothrombocytopenia progressive deafness",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/180/macrothrombocytopenia-and-granulocyte-inclusions-with-or-without-nephritis-or-sensorineural-hearing-loss",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/macrothrombocytopenia_progressive_deafness_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:34Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Macrothrombocytopenia progressive deafness",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081320/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/macrothrombocytopenia_progressive_deafness_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:37Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Mastocytosis cutaneous with short stature conductive hearing loss and microtia",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/7842/cutaneous-mastocytosis",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/mastocytosis_cutaneous_with_short_stature_conductive_hearing_loss_and_microtia_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:41Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Mastocytosis cutaneous with short stature conductive hearing loss and microtia",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10605361/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/mastocytosis_cutaneous_with_short_stature_conductive_hearing_loss_and_microtia_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:44Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Maternally inherited diabetes and deafness",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/27358/diabetes-deafness-syndrome-maternally-transmitted",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/maternally_inherited_diabetes_and_deafness_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:48Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Maternally inherited diabetes and deafness",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8654930/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/maternally_inherited_diabetes_and_deafness_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:51Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Nephropathy, deafness, and hyperparathyroidism",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/3940/nephropathy-deafness-hyperparathyroidism-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/nephropathy_deafness_and_hyperparathyroidism_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:55Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Nephropathy, deafness, and hyperparathyroidism",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1015593/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/nephropathy_deafness_and_hyperparathyroidism_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:16:58Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Nephrosis deafness urinary tract digital malformation",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/3943/nephrosis-deafness-urinary-tract-digital-malformations-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/nephrosis_deafness_urinary_tract_digital_malformation_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:02Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Nephrosis deafness urinary tract digital malformation",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272185/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/nephrosis_deafness_urinary_tract_digital_malformation_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:05Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Olivopontocerebellar atrophy deafness",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/4070/olivopontocerebellar-atrophy-deafness-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/olivopontocerebellar_atrophy_deafness_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:10Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Optic atrophy 1 and deafness",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2820104/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/optic_atrophy_1_and_deafness_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:13Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Optic atrophy 1 and deafness",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4221781/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/optic_atrophy_1_and_deafness_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:16Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Progressive deafness with stapes fixation",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/5170/progressive-deafness-with-stapes-fixation",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/progressive_deafness_with_stapes_fixation_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:20Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Progressive deafness with stapes fixation",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4422282/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/progressive_deafness_with_stapes_fixation_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:23Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Renal tubular acidosis with deafness",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/7552/renal-tubular-acidosis",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/renal_tubular_acidosis_with_deafness_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:27Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Renal tubular acidosis with deafness",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/renal-tubular-acidosis-with-deafness/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/renal_tubular_acidosis_with_deafness_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:34Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Renal tubular acidosis with deafness",
+    "source": "MedGen",
+    "url": "https://www.ncbi.nlm.nih.gov/medgen/98336",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/renal_tubular_acidosis_with_deafness_medgen.md",
+    "error": null,
+    "scraped_at": "2026-05-18T07:14:24Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Retinitis pigmentosa, deafness, mental retardation, and hypogonadism",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/17730/retinitis-pigmentosa-juvenile-cataract-short-stature-intellectual-disability-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/retinitis_pigmentosa_deafness_mental_retardation_and_hypogonadism_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:44Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Retinitis pigmentosa, deafness, mental retardation, and hypogonadism",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1049050/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/retinitis_pigmentosa_deafness_mental_retardation_and_hypogonadism_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:46Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Sudden sensorineural hearing loss",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/12927/sudden-sensorineural-hearing-loss",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/sudden_sensorineural_hearing_loss_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:50Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Sudden sensorineural hearing loss",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984980/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/sudden_sensorineural_hearing_loss_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:52Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Sudden sensorineural hearing loss",
+    "source": "NIDCD",
+    "url": "https://www.nidcd.nih.gov/health/sudden-deafness",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/sudden_sensorineural_hearing_loss_nidcd.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:17:57Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Yemenite deaf-blind hypopigmentation syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/5535/deaf-blind-hypopigmentation-syndrome-yemenite-type",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/yemenite_deaf_blind_hypopigmentation_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:00Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Genetic Hearing Loss and Gene Therapy",
+    "source": "CDC",
+    "url": "https://www.cdc.gov/hearing-loss-children-guide/parents-guide-genetics/about-genetics-and-hearing-loss.html",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/genetic_hearing_loss_and_gene_therapy_cdc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:04Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Genetic Hearing Loss and Gene Therapy",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6440668/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/genetic_hearing_loss_and_gene_therapy_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:08Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Congenital deafness with labyrinthine aplasia, microtia, and microdontia",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/10707/deafness-with-labyrinthine-aplasia-microtia-and-microdontia",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/congenital_deafness_with_labyrinthine_aplasia_microtia_and_microdontia_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:08Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Congenital deafness with labyrinthine aplasia, microtia, and microdontia",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/congenital-deafness-with-labyrinthine-aplasia-microtia-and-microdontia/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/congenital_deafness_with_labyrinthine_aplasia_microtia_and_microdontia_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:11Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Congenital deafness with labyrinthine aplasia, microtia, and microdontia",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10178790/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/congenital_deafness_with_labyrinthine_aplasia_microtia_and_microdontia_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:13Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Craniofacial-deafness-hand syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/1571/craniofacial-deafness-hand-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/craniofacial_deafness_hand_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:17Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Craniofacial-deafness-hand syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/craniofacial-deafness-hand-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/craniofacial_deafness_hand_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:21Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness-dystonia-optic neuronopathy syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/8331/deafness-dystonia-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_dystonia_optic_neuronopathy_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:26Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness-dystonia-optic neuronopathy syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/deafness-dystonia-optic-neuronopathy-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_dystonia_optic_neuronopathy_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:30Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness-dystonia-optic neuronopathy syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7057109/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_dystonia_optic_neuronopathy_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:32Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Hystrix-like ichthyosis with deafness",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/genetics/condition/hystrix-like-ichthyosis-with-deafness/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/hystrix_like_ichthyosis_with_deafness_medlineplus.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:36Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Keratitis-ichthyosis-deafness syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/3113/keratitis-ichthyosis-and-deafness-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/keratitis_ichthyosis_deafness_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:40Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Keratitis-ichthyosis-deafness syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6928269/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/keratitis_ichthyosis_deafness_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:43Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Nonsyndromic hearing loss",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/nonsyndromic-hearing-loss/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/nonsyndromic_hearing_loss_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:46Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Nonsyndromic hearing loss",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13116623/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/nonsyndromic_hearing_loss_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:49Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Nonsyndromic hearing loss",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13024665/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/nonsyndromic_hearing_loss_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:53Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Palmoplantar keratoderma with deafness",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/3094/palmoplantar-keratoderma-deafness-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/palmoplantar_keratoderma_with_deafness_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:54Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Palmoplantar keratoderma with deafness",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/palmoplantar-keratoderma-with-deafness/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/palmoplantar_keratoderma_with_deafness_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:56Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness infertility syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/11911/deafness-infertility-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_infertility_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:18:57Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness infertility syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/deafness-infertility-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_infertility_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:00Z"
+  },
+  {
+    "category": "Diseases related to Hearing or Deafness",
+    "disease": "Deafness infertility syndrome",
+    "source": "PubMed Central (PMC): h",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3028019/",
+    "status": "success",
+    "local_path": "scraped_data/diseases_related_to_hearing_or_deafness/deafness_infertility_syndrome_pubmed_central_pmc_h.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:03Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Mental Health (General)",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/medical-assessment-of-the-patient-with-psychiatric-symptoms",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/mental_health_general_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:08Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Mental Health (General)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9640224/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/mental_health_general_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:11Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Teen Mental Health",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/pediatrics/psychiatric-disorders-in-children-and-adolescents/overview-of-psychiatric-disorders-in-children-and-adolescents",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/teen_mental_health_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:21Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Child Mental Health",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11764674/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/child_mental_health_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:20Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Teen Mental Health",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/pediatrics/psychiatric-disorders-in-children-and-adolescents/overview-of-psychiatric-disorders-in-children-and-adolescents",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/teen_mental_health_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:21Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Teen Mental Health",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7080305/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/teen_mental_health_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:23Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Anxiety Disorders",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/generalized-anxiety-disorder?query=Anxiety",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/anxiety_disorders_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:28Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Anxiety Disorders",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11429092/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/anxiety_disorders_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:32Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Panic Disorder",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/panic-attacks-and-panic-disorder?query=Panic%20Disorder",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/panic_disorder_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:37Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Panic Disorder",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7496854/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/panic_disorder_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:41Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Phobias (Specific/Social Phobias)",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/specific-phobias?query=Phobias",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/phobias_specificsocial_phobias_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:46Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Phobias (Specific/Social Phobias)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4079768/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/phobias_specificsocial_phobias_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:49Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Bipolar Disorder",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/bipolar_disorder_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:55Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Bipolar Disorder",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2978760/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/bipolar_disorder_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:19:59Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Depression (Depressive Disorders)",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/depression_depressive_disorders_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:04Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Depression (Depressive Disorders)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2866498/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/depression_depressive_disorders_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:07Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Postpartum Depression (Perinatal Mood Specifiers)",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-depression?query=Postpartum%20Depression",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/postpartum_depression_perinatal_mood_specifiers_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:14Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Postpartum Depression (Perinatal Mood Specifiers)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5414210/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/postpartum_depression_perinatal_mood_specifiers_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:17Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Schizophrenia",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia?query=Schizophrenia",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/schizophrenia_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:21Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Schizophrenia",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5887839/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/schizophrenia_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:23Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Personality Disorders",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/personality_disorders_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:28Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Personality Disorders",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5237511/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/personality_disorders_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:31Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Obsessive-Compulsive Disorder (OCD)",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/obsessive_compulsive_disorder_ocd_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:35Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Obsessive-Compulsive Disorder (OCD)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11497754/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/obsessive_compulsive_disorder_ocd_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:39Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Eating Disorders",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/feeding-and-eating-disorders/binge-eating-disorder?query=Eating%20Disorders",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/eating_disorders_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:44Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Eating Disorders",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10444681/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/eating_disorders_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:47Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Attention Deficit Hyperactivity Disorder (ADHD)",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/pediatrics/learning-and-developmental-disorders/attention-deficit-hyperactivity-disorder-adhd",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/attention_deficit_hyperactivity_disorder_adhd_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:52Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Attention Deficit Hyperactivity Disorder (ADHD)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838471/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/attention_deficit_hyperactivity_disorder_adhd_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:20:55Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Post-Traumatic Stress Disorder (PTSD)",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/posttraumatic-stress-disorder-ptsd?query=Post-Traumatic%20Stress%20Disorder",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/post_traumatic_stress_disorder_ptsd_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:01Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Post-Traumatic Stress Disorder (PTSD)",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10671801/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/post_traumatic_stress_disorder_ptsd_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:04Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Autism / Autism Spectrum Disorder",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/pediatrics/learning-and-developmental-disorders/autism-spectrum-disorder?autoredirectid=23791",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/autism_autism_spectrum_disorder_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:10Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Autism / Autism Spectrum Disorder",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11977825/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/autism_autism_spectrum_disorder_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:13Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Autism / Autism Spectrum Disorder",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137411/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/autism_autism_spectrum_disorder_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:17Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Pervasive Developmental Disorders",
+    "source": "Merck Manuals Professional",
+    "url": "https://www.merckmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/rett-syndrome?query=Rett%20syndrome",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/pervasive_developmental_disorders_merck_manuals_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:22Z"
+  },
+  {
+    "category": "Mental Health, Illness, and Disorder",
+    "disease": "Pervasive Developmental Disorders",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3399588/",
+    "status": "success",
+    "local_path": "scraped_data/mental_health_illness_and_disorder/pervasive_developmental_disorders_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:25Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Malignant hyperthermia susceptibility type 3 (MHS3)",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/6964/malignant-hyperthermia-of-anesthesia",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/malignant_hyperthermia_susceptibility_type_3_mhs3_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:29Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Malignant hyperthermia susceptibility type 3 (MHS3)",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/malignant-hyperthermia/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/malignant_hyperthermia_susceptibility_type_3_mhs3_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:33Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Scheie syndrome (Attenuated Mucopolysaccharidosis Type I)",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/12561/mucopolysaccharidosis-mps-i-s",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/scheie_syndrome_attenuated_mucopolysaccharidosis_type_i_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:37Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Scheie syndrome (Attenuated Mucopolysaccharidosis Type I)",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/mucopolysaccharidosis-type-i/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/scheie_syndrome_attenuated_mucopolysaccharidosis_type_i_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:40Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Natal teeth, intestinal pseudoobstruction and patent ductus",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/3909/natal-teeth-intestinal-pseudoobstruction-and-patent-ductus",
+    "status": "skipped",
+    "local_path": "scraped_data/rare_and_genetic_diseases/natal_teeth_intestinal_pseudoobstruction_and_patent_ductus_gard.md",
+    "error": "GARD retired this specific concept page; covered by MedlinePlus Genetics",
+    "scraped_at": null
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Natal teeth, intestinal pseudoobstruction and patent ductus",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/intestinal-pseudo-obstruction/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/natal_teeth_intestinal_pseudoobstruction_and_patent_ductus_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:56Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Steatocystoma multiplex with natal teeth",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/5004/steatocystoma-multiplex-natal-teeth-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/steatocystoma_multiplex_with_natal_teeth_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:21:59Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Steatocystoma multiplex with natal teeth",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/steatocystoma-multiplex/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/steatocystoma_multiplex_with_natal_teeth_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:02Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "X-linked congenital stationary night blindness",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/3995/x-linked-congenital-stationary-night-blindness",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/x_linked_congenital_stationary_night_blindness_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:06Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "X-linked congenital stationary night blindness",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/x-linked-congenital-stationary-night-blindness/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/x_linked_congenital_stationary_night_blindness_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:09Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Brugada syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/1030/brugada-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/brugada_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:13Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Brugada syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/brugada-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/brugada_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:17Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Rabson-Mendenhall syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/226/rabson-mendenhall-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/rabson_mendenhall_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:20Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Rabson-Mendenhall syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/rabson-mendenhall-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/rabson_mendenhall_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:24Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Alagille syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/804/arteriohepatic-dysplasia",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/alagille_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:27Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Alagille syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/alagille-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/alagille_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:31Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "North American Indian childhood cirrhosis",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/north-american-indian-childhood-cirrhosis/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/north_american_indian_childhood_cirrhosis_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:34Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Prader-Willi syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/5575/prader-willi-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/prader_willi_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:39Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Prader-Willi syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/prader-willi-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/prader_willi_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:41Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Klinefelter syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/klinefelter-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/klinefelter_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:43Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Cornelia de Lange syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/10109/de-lange-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/cornelia_de_lange_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:47Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Cornelia de Lange syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/cornelia-de-lange-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/cornelia_de_lange_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:53Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Mowat-Wilson syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/9673/mowat-wilson-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/mowat_wilson_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:22:57Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Mowat-Wilson syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/mowat-wilson-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/mowat_wilson_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:00Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Wilson disease",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/7893/wilson-disease",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/wilson_disease_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T07:14:37Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Wilson disease",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/wilson-disease/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/wilson_disease_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:15Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Wolman disease (Lysosomal Acid Lipase Deficiency)",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/12097/lysosomal-acid-lipase-deficiency",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/wolman_disease_lysosomal_acid_lipase_deficiency_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:20Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Wolman disease (Lysosomal Acid Lipase Deficiency)",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/lysosomal-acid-lipase-deficiency/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/wolman_disease_lysosomal_acid_lipase_deficiency_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:24Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Paget disease of bone",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/7403/paget-disease-of-bone",
+    "status": "skipped",
+    "local_path": "scraped_data/rare_and_genetic_diseases/paget_disease_of_bone_gard.md",
+    "error": "Not classified as a rare disease by NIH GARD anymore; fully covered by MedlinePlus",
+    "scraped_at": null
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Paget disease of bone",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/pagetsdiseaseofbone.html",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/paget_disease_of_bone_medlineplus.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:37Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Central core disease",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/6014/central-core-myopathy",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/central_core_disease_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:41Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Central core disease",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/central-core-disease/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/central_core_disease_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:43Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Dent disease 1",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/13105/dent-disease",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/dent_disease_1_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:47Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Dent disease 1",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/dent-disease/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/dent_disease_1_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:50Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "21-hydroxylase deficiency",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/12665/classic-congenital-adrenal-hyperplasia-due-to-21-hydroxylase-deficiency",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/21_hydroxylase_deficiency_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:23:54Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "21-hydroxylase deficiency",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/21-hydroxylase-deficiency/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/21_hydroxylase_deficiency_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:00Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "MECP2 duplication syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/9781/syndromic-x-linked-intellectual-disability-lubs-type",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/mecp2_duplication_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:05Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "MECP2 duplication syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/mecp2-duplication-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/mecp2_duplication_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:09Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Hereditary hemorrhagic telangiectasia (HHT)",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/6626/hereditary-hemorrhagic-telangiectasia",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/hereditary_hemorrhagic_telangiectasia_hht_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:13Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Hereditary hemorrhagic telangiectasia (HHT)",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/hereditary-hemorrhagic-telangiectasia/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/hereditary_hemorrhagic_telangiectasia_hht_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:17Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Histidinemia",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/6661/histidinemia",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/histidinemia_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:21Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Histidinemia",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/histidinemia/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/histidinemia_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:25Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Oculodentoosseous dysplasia (ODOD)",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/7239/oculodentodigital-dysplasia",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/oculodentoosseous_dysplasia_odod_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:30Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Dercum's disease",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6486061/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/dercums_disease_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:34Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Williams Syndrome",
+    "source": "GARD",
+    "url": "https://rarediseases.info.nih.gov/diseases/7891/williams-syndrome",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/williams_syndrome_gard.md",
+    "error": null,
+    "scraped_at": "2026-05-18T07:21:55Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Williams Syndrome",
+    "source": "MedlinePlus Genetics",
+    "url": "https://medlineplus.gov/genetics/condition/williams-syndrome/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/williams_syndrome_medlineplus_genetics.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:49Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Congenital ectodermal dysplasia",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8361973/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/congenital_ectodermal_dysplasia_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:52Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Congenital ectodermal dysplasia",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4195577/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/congenital_ectodermal_dysplasia_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:12:33Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Heimler syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093430/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/heimler_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:55Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Heimler syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4596894/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/heimler_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:24:58Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Non-oligodontia syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10742796/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/non_oligodontia_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:01Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Non-oligodontia syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10292124/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/non_oligodontia_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:04Z"
+  },
+  {
+    "category": "Rare and Genetic Diseases",
+    "disease": "Non-oligodontia syndrome",
+    "source": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4335449/",
+    "status": "success",
+    "local_path": "scraped_data/rare_and_genetic_diseases/non_oligodontia_syndrome_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:07Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Breast Cancer",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/breast-cancer",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/breast_cancer_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:15Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Prostate Cancer",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4778362/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/prostate_cancer_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:18Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Stroke",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/stroke_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:23Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Alzheimer's Disease",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/neurologic-disorders/delirium-and-dementia/alzheimer-disease",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/alzheimers_disease_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:29Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Glaucoma",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/ophthalmology/glaucoma/overview-of-glaucoma",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/glaucoma_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:37Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "High Blood Pressure",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/high_blood_pressure_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:42Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Urinary Tract Infections",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6502976/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/urinary_tract_infections_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:45Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Alcohol Use and Older Adults",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/alcohol_use_and_older_adults_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:53Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Osteoarthritis",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/osteoarthritis_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:25:58Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Diabetes",
+    "source": "Merck Manual Professional",
+    "url": "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetes-mellitus-dm",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/diabetes_merck_manual_professional.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:05Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Medicare and Continuing Care",
+    "source": "Merck Manual Professional (Skilled Nursing Facilities)",
+    "url": "https://www.merckmanuals.com/professional/geriatrics/providing-care-to-older-adults/skilled-nursing-facilities",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/medicare_and_continuing_care_merck_manual_professional_skilled_nursing_facilities.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:10Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Medicare and Continuing Care",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1089025/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/medicare_and_continuing_care_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:14Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Medicare and Continuing Care",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356658/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/medicare_and_continuing_care_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:17Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Vaccines for Adults",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317585/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/vaccines_for_adults_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:21Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Vaccines for Adults",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909890/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/vaccines_for_adults_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:25Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Cancers",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9642055/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/cancers_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:29Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Cancers",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781165/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/cancers_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:34Z"
+  },
+  {
+    "category": "Top Diseases from MedQuAD",
+    "disease": "Pregnancy",
+    "source": "PubMed Central (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8358245/",
+    "status": "success",
+    "local_path": "scraped_data/top_diseases_from_medquad/pregnancy_pubmed_central_pmc.md",
+    "error": null,
+    "scraped_at": "2026-05-18T06:26:39Z"
+  }
+]

@@ -1,0 +1,48 @@
+Category: Top Diseases from MedQuAD
+===================================
+
+1. Breast Cancer
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/breast-cancer
+
+2. Prostate Cancer
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4778362/
+
+3. Stroke
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke
+
+4. Alzheimer's Disease
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/neurologic-disorders/delirium-and-dementia/alzheimer-disease
+
+5. Glaucoma
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/ophthalmology/glaucoma/overview-of-glaucoma
+
+6. High Blood Pressure
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension
+
+7. Urinary Tract Infections
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6502976/
+
+8. Alcohol Use and Older Adults
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal
+
+9. Osteoarthritis
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa
+
+10. Diabetes
+   - Merck Manual Professional: https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetes-mellitus-dm
+
+11. Medicare and Continuing Care
+   - Merck Manual Professional (Skilled Nursing Facilities): https://www.merckmanuals.com/professional/geriatrics/providing-care-to-older-adults/skilled-nursing-facilities
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1089025/
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356658/
+
+12. Vaccines for Adults
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317585/
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909890/
+
+13. Cancers
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9642055/
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781165/
+
+14. Pregnancy
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8358245/

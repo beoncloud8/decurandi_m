@@ -56,3 +56,6 @@ When you make a call to the MedGemma (or Gemini 1.5 Pro) model in the cloud, you
 ```
 
 The model will now automatically search your PDFs, extract the relevant clinical guidelines, and use them to formulate the Provider Brief, ensuring 100% grounded outputs.
+
+---
+[Next: Production Deployment](./08-vertex-ai-deployment.md)

@@ -1,0 +1,71 @@
+Category: Mental Health, Illness, and Disorder
+=============================================
+
+1. Mental Health (General)
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/medical-assessment-of-the-patient-with-psychiatric-symptoms
+   - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC9640224/
+
+2. Child Mental Health
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/pediatrics/psychiatric-disorders-in-children-and-adolescents/overview-of-psychiatric-disorders-in-children-and-adolescents
+   - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11764674/
+
+3. Teen Mental Health
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/pediatrics/psychiatric-disorders-in-children-and-adolescents/overview-of-psychiatric-disorders-in-children-and-adolescents
+   - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7080305/
+
+4. Anxiety Disorders
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/generalized-anxiety-disorder?query=Anxiety
+   - PubMed Central (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11429092/
+
+5. Panic Disorder
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/panic-attacks-and-panic-disorder?query=Panic%20Disorder
+   - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7496854/
+
+6. Phobias (Specific/Social Phobias)
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/specific-phobias?query=Phobias
+   - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4079768/
+
+7. Bipolar Disorder
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders
+   - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC2978760/
+
+8. Depression (Depressive Disorders)
+   - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders
+   - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC2866498/
+
+9. Postpartum Depression (Perinatal Mood Specifiers)
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-depression?query=Postpartum%20Depression
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5414210/
+
+10. Schizophrenia
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia?query=Schizophrenia
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5887839/
+
+11. Personality Disorders
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5237511/
+
+12. Obsessive-Compulsive Disorder (OCD)
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11497754/
+
+13. Eating Disorders
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/feeding-and-eating-disorders/binge-eating-disorder?query=Eating%20Disorders
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10444681/
+
+14. Attention Deficit Hyperactivity Disorder (ADHD)
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/pediatrics/learning-and-developmental-disorders/attention-deficit-hyperactivity-disorder-adhd
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10838471/
+
+15. Post-Traumatic Stress Disorder (PTSD)
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/posttraumatic-stress-disorder-ptsd?query=Post-Traumatic%20Stress%20Disorder
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10671801/
+
+16. Autism / Autism Spectrum Disorder
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/pediatrics/learning-and-developmental-disorders/autism-spectrum-disorder?autoredirectid=23791
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11977825/
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4137411/
+
+17. Pervasive Developmental Disorders
+    - Merck Manuals Professional: https://www.merckmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/rett-syndrome?query=Rett%20syndrome
+    - PubMed Central (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC3399588/
