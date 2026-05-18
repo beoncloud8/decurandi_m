@@ -70,7 +70,6 @@ GEMINI_API_KEY=your_gemini_api_key_here
 
 ---
 
-## 🏆 Kaggle Gemma Hackathon
 Decurandi is submitted as a showcase of the power and feasibility of **Gemma** for highly private clinical AI solutions. By running a fine-tuned Gemma 2B locally, we show that state-of-the-art medical summarization and data protection can happen directly on the clinician's machine, keeping patient data where it belongs.
 
 *Built with React, Vite, Gemma, and KerasNLP.*
