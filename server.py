@@ -26,17 +26,24 @@ try:
     gemma_lm = keras_nlp.models.Gemma4CausalLM.from_preset("gemma4_instruct_2b")
     
     print("Applying fine-tuned medical weights (Rank 16)...")
-    gemma_lm.backbone.enable_lora(rank=16)
+    gemma_lm.backbone.enable_lora(16)
     
     if os.path.exists(LORA_WEIGHTS_PATH):
-        gemma_lm.backbone.load_lora_weights(LORA_WEIGHTS_PATH)
+        try:
+            gemma_lm.backbone.load_lora_weights(LORA_WEIGHTS_PATH)
+        except KeyError:
+            # Fallback if the weights were saved via save_weights() instead of save_lora_weights()
+            gemma_lm.load_weights(LORA_WEIGHTS_PATH)
         print("Medical weights loaded successfully!")
     else:
-        print(f"WARNING: LoRA weights not found at {LORA_WEIGHTS_PATH}.")
+        print(f"WARNING: Model file not found at {LORA_WEIGHTS_PATH}.")
+        gemma_lm = None
 except ImportError:
     print("WARNING: keras or keras_nlp not installed. Running in simulation mode.")
     gemma_lm = None
 except Exception as e:
+    import traceback
+    traceback.print_exc()
     print(f"Error loading model: {e}")
     print("Running in simulation mode.")
     gemma_lm = None
