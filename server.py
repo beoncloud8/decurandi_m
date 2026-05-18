@@ -1,4 +1,5 @@
 import json
+import re
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import os
 from rag_retriever import RAGRetriever
@@ -7,123 +8,131 @@ print("Initializing Decurandi Local Backend...")
 
 # Define the paths for your model
 MODEL_DIR = "decurandi_keras"
-LORA_WEIGHTS_PATH = os.path.join(MODEL_DIR, "decurandi_gemma_final_rank16.keras")
+LORA_WEIGHTS_PATH = os.path.join(MODEL_DIR, "decurandi_gemma_final_rank16.weights.h5")
 
-# Initialize RAG Retriever
-print("Initializing RAG Index...")
+# Initialize Vector RAG Retriever
+print("Initializing Local Vector RAG Index...")
 retriever = RAGRetriever(rag_dir="decurandi_rag")
 retriever.build_index()
 
 # Attempt to load keras and the model
 try:
+    os.environ["KERAS_BACKEND"] = "jax"
     import keras
+    keras.config.set_dtype_policy("bfloat16")
     import keras_nlp
     
     print("Loading base Gemma model...")
-    # Adjust the preset name based on your specific Gemma 4 E2B base model
-    # For now, using a standard Gemma 2b preset as placeholder
-    gemma_lm = keras_nlp.models.GemmaCausalLM.from_preset("gemma_instruct_2b_en")
+    gemma_lm = keras_nlp.models.Gemma4CausalLM.from_preset("gemma4_instruct_2b")
     
     print("Applying fine-tuned medical weights (Rank 16)...")
     gemma_lm.backbone.enable_lora(rank=16)
     
-    # We only load weights if the file exists to avoid crashing if you haven't downloaded it yet
     if os.path.exists(LORA_WEIGHTS_PATH):
         gemma_lm.backbone.load_lora_weights(LORA_WEIGHTS_PATH)
         print("Medical weights loaded successfully!")
     else:
         print(f"WARNING: LoRA weights not found at {LORA_WEIGHTS_PATH}.")
-        print("Please download decurandi_gemma_final_rank16.keras from Kaggle and place it in the decurandi_keras folder.")
 except ImportError:
     print("WARNING: keras or keras_nlp not installed. Running in simulation mode.")
-    print("Please make sure jax, keras, and keras_nlp are installed if you want to use the local model.")
     gemma_lm = None
 except Exception as e:
     print(f"Error loading model: {e}")
     print("Running in simulation mode.")
     gemma_lm = None
 
-def retrieve_rag_context(query):
-    """Retrieve high-fidelity RAG context from indexed clinical datasets"""
-    results = retriever.retrieve(query, top_k=3)
+def execute_search_tool(query):
+    """Executes the vector similarity search over clinical documents"""
+    print(f"\n[AGENT] Executing tool: search('{query}')")
+    results = retriever.retrieve(query, top_k=2)
     if not results:
-        return "General medical knowledge guidelines apply."
+        return "No specific guidelines found in local database."
     
-    formatted_context = []
+    formatted = []
     for r in results:
-        formatted_context.append(
-            f"Source: {r['source']} (Disease/Topic: {r['disease']})\n"
-            f"Link: {r['url']}\n"
-            f"Guidelines:\n{r['text']}"
-        )
-    return "\n\n---\n\n".join(formatted_context)
+        formatted.append(f"SOURCE: {r['source']} | DISEASE: {r['disease']}\nGUIDELINE: {r['text'][:500]}")
+    return "\n---\n".join(formatted)
 
 def process_with_model(transcript):
-    # 1. Retrieve relevant RAG context
-    rag_context = retrieve_rag_context(transcript)
-    
-    # 2. Build the augmented prompt
-    prompt = f"""You are Decurandi, an expert medical AI running locally.
-Analyze the following patient transcript. Provide a structured clinical summary.
+    if gemma_lm is None:
+        return run_simulation_mock(transcript)
 
-MEDICAL GUIDELINES (RAG CONTEXT):
-{rag_context}
+    print("\nStarting Agentic Tool-Calling Loop...")
+    system_prompt = """You are Decurandi, an expert medical AI. You analyze patient transcripts.
+You have access to a local clinical vector database.
 
-PATIENT TRANSCRIPT:
-{transcript}
+If you need to look up guidelines, use the search tool by outputting exactly:
+<tool>search("your query here")</tool>
 
-Please provide your analysis in the following JSON format ONLY:
-{{
-  "provider_brief": {{
+Once you have enough information, output your final clinical summary in ONLY the following JSON format:
+{
+  "provider_brief": {
     "hpi": "History of present illness summary",
-    "red_flags": ["any warning signs"],
-    "ddx": ["list of differential diagnoses"]
-  }},
-  "patient_guide": {{
+    "red_flags": ["warning signs"],
+    "ddx": ["differentials"]
+  },
+  "patient_guide": {
     "summary": "Patient-friendly summary",
-    "questions_to_ask": ["questions for the doctor"]
-  }}
-}}
+    "questions_to_ask": ["questions to ask"]
+  }
+}
 """
-
-    if gemma_lm is not None:
-        print("Generating response with local model...")
+    
+    conversation = f"{system_prompt}\n\nPATIENT TRANSCRIPT:\n{transcript}\n\nAI:"
+    max_turns = 3
+    
+    for turn in range(max_turns):
+        print(f"[AGENT] Turn {turn+1} Thinking...")
         try:
-            # Generate response
-            response = gemma_lm.generate(prompt, max_length=1024)
-            # Extract JSON part
-            start_idx = response.find('{')
-            end_idx = response.rfind('}') + 1
+            # Generate the next segment
+            response = gemma_lm.generate(conversation, max_length=1500)
+            
+            # The model returns the full prompt + generation. Isolate the new output.
+            new_output = response[len(conversation):]
+            
+            # Check for tool call
+            tool_match = re.search(r'<tool>search\("([^"]+)"\)</tool>', new_output)
+            
+            if tool_match:
+                query = tool_match.group(1)
+                observation = execute_search_tool(query)
+                
+                # We extract everything up to the tool call and append the observation
+                tool_call_idx = new_output.find('</tool>') + len('</tool>')
+                conversation += new_output[:tool_call_idx] + f"\nOBSERVATION:\n{observation}\nAI:"
+                continue # Loop again to let the model continue reasoning
+                
+            # If no tool call, look for JSON final answer
+            start_idx = new_output.find('{')
+            end_idx = new_output.rfind('}') + 1
             if start_idx != -1 and end_idx != -1:
-                json_str = response[start_idx:end_idx]
+                json_str = new_output[start_idx:end_idx]
                 return json.loads(json_str)
             else:
-                raise ValueError("Model did not return valid JSON")
+                raise ValueError("Model did not return a tool call or valid JSON")
+                
         except Exception as e:
-            print(f"Error during generation: {e}")
-            # Fallback to mock on error
-            pass
+            print(f"Error during agent turn: {e}")
+            break
             
-    # Dynamic Mock response if model is not loaded or failed
+    # Fallback to simulation if loop fails or maxes out
+    return run_simulation_mock(transcript)
+
+def run_simulation_mock(transcript):
     print("Returning dynamic RAG-augmented mock response (model not loaded or generation failed)...")
     results = retriever.retrieve(transcript, top_k=2)
     inferred_ddx = list(set([r['disease'] for r in results])) if results else []
     
-    # Grab first RAG result snippet for HPI enhancement
     rag_snippet = results[0]['text'][:200] if results else "No specific guideline matched."
     
     return {
         "provider_brief": {
             "hpi": f"Patient reports: '{transcript[:100]}...'. Correlation with local medical database indicates reference to {', '.join(inferred_ddx) if inferred_ddx else 'general indicators'}. Key guideline match: {rag_snippet}...",
-            "red_flags": [
-                "Sudden severe onset of localized symptoms",
-                "Fever spike or signs of systemic infection",
-                "Intolerance to oral fluids / dehydration risk"
-            ],
+            "red_flags": ["Requires clinical evaluation", "Fever spike or signs of systemic infection"],
             "ddx": inferred_ddx if inferred_ddx else ["Viral gastroenteritis", "Stress headache", "Transient infection"]
         },
         "patient_guide": {
-            "summary": f"Your symptoms match patterns documented for {', '.join(inferred_ddx) if inferred_ddx else 'common illnesses'}. We have securely matched your description with medical literature on your device.",
+            "summary": f"Your symptoms match patterns documented for {', '.join(inferred_ddx) if inferred_ddx else 'common illnesses'}. We securely matched your description with medical literature on your device.",
             "questions_to_ask": [
                 f"Could my symptoms be related to {inferred_ddx[0] if inferred_ddx else 'a common infection'}?",
                 "What diagnostic tests should I take next?",
@@ -154,8 +163,6 @@ class RequestHandler(BaseHTTPRequestHandler):
                 transcript = data.get('transcript', '')
                 
                 print(f"Received request to analyze transcript...")
-                
-                # Process with RAG + Gemma model
                 result = process_with_model(transcript)
                 
                 self.send_response(200)

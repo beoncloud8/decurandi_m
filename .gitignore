@@ -22,3 +22,22 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ML model weights (large binary files)
+*.keras
+*.h5
+*.bin
+*.gguf
+
+# Vector / local databases
+*.db
+*.sqlite
+
+# Debug / scratch
+lora_debug.txt
